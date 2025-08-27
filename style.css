@@ -1,0 +1,73 @@
+* {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body {
+    background-color: #d6e1e3;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.j-c-c {
+    justify-items: center;
+}
+
+.b-r-1rem {
+    border-radius: 1rem;
+}
+
+.container {
+    background-color: white;
+    width: 45%;
+    height: 80%;
+}
+
+.inputcontainer {
+    margin-top: 3rem;
+    text-align: center;
+}
+
+input {
+    width: 20rem;
+    height: 2rem;
+    font-size: larger;
+    border: 2px solid #97989c;
+    padding-left: 0.8rem;
+}
+
+.option {
+    display: flex;
+    gap: 5.5rem;
+    margin-top: 1.5rem;
+}
+
+.optionbutton{
+  background-color: #ffffff;
+  padding: 0.2rem;
+}
+.optionbutton:active{
+   background-color: blue;
+   color: white;
+}
+.button {
+    margin-top: 2rem;
+    padding: 0.5rem 1rem 0.5rem 1rem;
+    font-size: medium;
+    background-color: #43494e;
+    color: white;
+    border-radius: 0.2rem;
+    border: none;
+    margin-bottom: 3rem;
+}
+
+.showpasswordcontainer {
+    font-size: large;
+    margin-top: 2rem;
+    width: 80%;
+    height: 25%;
+    overflow: auto;
+    text-align: center;
+}
